@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//letterboxd-ical//EN
+X-WR-CALNAME:Letterboxd watchlist
+BEGIN:VEVENT
+UID:avengers-doomsday-theatrical@letterboxd-ical
+DTSTAMP:20261202T195743Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:🎬 Avengers: Doomsday (2026) (Theatrical)
+URL:https://letterboxd.com/film/avengers-doomsday/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dune-part-three-theatrical@letterboxd-ical
+DTSTAMP:20261202T195743Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:🎬 Dune: Part Three (2026) (Theatrical)
+URL:https://letterboxd.com/film/dune-part-three/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-batman-part-ii-theatrical@letterboxd-ical
+DTSTAMP:20261202T195743Z
+DTSTART;VALUE=DATE:20280218
+SUMMARY:🎬 The Batman: Part II (2028) (Theatrical)
+URL:https://letterboxd.com/film/the-batman-part-ii/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
